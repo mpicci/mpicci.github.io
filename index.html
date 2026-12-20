@@ -25,7 +25,6 @@
           <div class="navbar-header">
             <a href="/" class="navbar-brand">
               <div>
-                <img src="/images/marco.jpg" class="img-circle" />
                 Marco Piccirilli
               </div>
             </a>
@@ -125,6 +124,18 @@ The interest in medical imaging took me to join the newly established <a href="h
   <td class="col-md-3">Apr 2018</td>
   <td>I started working as a researcher at <a href="http://wvumedicine.org/heart/">Heart and Vascular Institute</a>.</td>
 </tr>
+</table>
+
+<p>
+  <a class="sectionToggle collapsed" href="#olderNews" aria-expanded="false" aria-controls="olderNews">
+    <i class="fa fa-chevron-down"></i>
+    <span class="toggle-more">Show earlier news (2010 &ndash; 2017)</span>
+    <span class="toggle-less">Hide earlier news</span>
+  </a>
+</p>
+
+<div class="collapse" id="olderNews">
+<table class="table table-hover">
 <tr>
   <td class="col-md-3">Dec 2017</td>
   <td>I defended successfully my dissertation on <a href="https://search.proquest.com/docview/2043000267?pq-origsite=gscholar">machine learning approaches for human body shape analysis.</a> </td>
@@ -167,39 +178,22 @@ The interest in medical imaging took me to join the newly established <a href="h
 <td class="col-md-3"><h4><a href="/news">View all news</a></h4></td>
 </tr>
 </table>
+</div>
 
-<h2 id="i-classfa-fa-chevron-righti-education"><i class="fa fa-chevron-right"></i> Education</h2>
-
+<h2 id="i-classfa-fa-chevron-righti-research-experience"><i class="fa fa-chevron-right"></i> Research and Work Experience</h2>
 <table class="table table-hover">
-  <tr>
-    <td class="col-md-3">Jan 2010 - May 2018</td>
-    <td>
-        <strong>Ph.D. in Electrical Engineering</strong><br />
-        Computer Vision, Machine Learning, Biometric.<br />
-      West Virginia University<br />
-      Morgantown, WV (USA)
-    </td>
-    <td>
-        Fullfilled requirement for <br /><strong>Ms Computer Science</strong>
-        <br />
-      West Virginia University
-    </td>
-  </tr>
-  <tr>
-    <td class="col-md-3">       - Apr 2007</td>
-    <td>
-        <strong>"Laurea" Degree Telecommunication Engineering</strong>
-        <br />
-        Specialty: Optical Communication<br />
-        Focus: Source coding, source-channel coding,<br />
-        distribuited video coding.<br />
-      Padua University (Italy)
-    </td>
-  </tr>
-</table>
-
-<h2 id="i-classfa-fa-chevron-righti-research-experience"><i class="fa fa-chevron-right"></i> Research Experience</h2>
-<table class="table table-hover">
+<tr>
+  <td class="col-md-3">2025 - present</td>
+  <td>
+    <strong>Brambles</strong> <br />
+  </td>
+</tr>
+<tr>
+  <td class="col-md-3">2024 - 2025</td>
+  <td>
+    <strong>Independent Researcher</strong> <br />
+  </td>
+</tr>
 <tr>
   <td class="col-md-3">2019 - 2024</td>
   <td>
@@ -223,6 +217,18 @@ The interest in medical imaging took me to join the newly established <a href="h
     Machine learning and computer vision for Cardiovascular imaging.
   </td>
 </tr>
+</table>
+
+<p>
+  <a class="sectionToggle collapsed" href="#olderExperience" aria-expanded="false" aria-controls="olderExperience">
+    <i class="fa fa-chevron-down"></i>
+    <span class="toggle-more">Show earlier experience (2007 &ndash; 2018)</span>
+    <span class="toggle-less">Hide earlier experience</span>
+  </a>
+</p>
+
+<div class="collapse" id="olderExperience">
+<table class="table table-hover">
 <tr>
   <td class="col-md-3">Jan 2010 - May 2018</td>
   <td>
@@ -260,6 +266,55 @@ The interest in medical imaging took me to join the newly established <a href="h
     Segmentation of vessels structures, and macular retinopathy in retinal images.
   </td>
 </tr>
+</table>
+</div>
+
+<script>
+// Drives the "Show earlier ..." toggles (#olderNews, #olderExperience) using
+// Bootstrap's own .collapse/.in classes. Done in plain JS rather than
+// data-toggle="collapse" because the vendored Bootstrap 3.3.6 refuses to
+// initialize against jQuery 3.x, so its collapse plugin never runs.
+(function () {
+  var toggles = document.querySelectorAll('.sectionToggle');
+  Array.prototype.forEach.call(toggles, function (toggle) {
+    var target = document.querySelector(toggle.getAttribute('href'));
+    if (!target) return;
+    toggle.addEventListener('click', function (e) {
+      e.preventDefault();
+      var open = target.classList.toggle('in');
+      toggle.classList.toggle('collapsed', !open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+})();
+</script>
+
+<h2 id="i-classfa-fa-chevron-righti-education"><i class="fa fa-chevron-right"></i> Education</h2>
+
+<table class="table table-hover">
+  <tr>
+    <td>
+        <strong>Ph.D. in Electrical Engineering</strong><br />
+        Computer Vision, Machine Learning, Biometric.<br />
+      West Virginia University<br />
+      Morgantown, WV (USA)
+    </td>
+    <td>
+        Fullfilled requirement for <br /><strong>Ms Computer Science</strong>
+        <br />
+      West Virginia University
+    </td>
+  </tr>
+  <tr>
+    <td>
+        <strong>"Laurea" Degree Telecommunication Engineering</strong>
+        <br />
+        Specialty: Optical Communication<br />
+        Focus: Source coding, source-channel coding,<br />
+        distribuited video coding.<br />
+      Padua University (Italy)
+    </td>
+  </tr>
 </table>
 
 <h2 id="i-classfa-fa-chevron-righti-selected-publications"><i class="fa fa-chevron-right"></i> Selected Publications</h2>

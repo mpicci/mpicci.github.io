@@ -55,11 +55,24 @@ img {
     height: 100%;
 }
 
-.navbar-brand img {
-    margin: 0px;
-    padding: 0px;
-    height: 100%;
-    border: none;
+/* "Show earlier ..." section toggles. The trigger carries .collapsed while its
+   target is hidden, so the label and chevron swap with CSS only. */
+.sectionToggle .toggle-less,
+.sectionToggle.collapsed .toggle-more {
+    display: inline;
+}
+
+.sectionToggle .toggle-more,
+.sectionToggle.collapsed .toggle-less {
+    display: none;
+}
+
+.sectionToggle .fa {
+    transition: transform 0.2s ease-in-out;
+}
+
+.sectionToggle:not(.collapsed) .fa {
+    transform: rotate(180deg);
 }
 
 @media (max-width: 767px) {
