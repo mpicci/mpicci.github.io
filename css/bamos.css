@@ -55,6 +55,26 @@ img {
     height: 100%;
 }
 
+/* "Show earlier news" toggle: Bootstrap puts .collapsed on the trigger
+   while #olderNews is hidden, so the label and chevron swap with CSS only. */
+.newsToggle .news-less,
+.newsToggle.collapsed .news-more {
+    display: inline;
+}
+
+.newsToggle .news-more,
+.newsToggle.collapsed .news-less {
+    display: none;
+}
+
+.newsToggle .fa {
+    transition: transform 0.2s ease-in-out;
+}
+
+.newsToggle:not(.collapsed) .fa {
+    transform: rotate(180deg);
+}
+
 @media (max-width: 767px) {
     .idxHdr {
         width: 100%;
