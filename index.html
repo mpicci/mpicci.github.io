@@ -67,10 +67,10 @@ The interest in medical imaging took me to join the newly established <a href="h
 </table>
 
 <p>
-  <a class="newsToggle collapsed" href="#olderNews" aria-expanded="false" aria-controls="olderNews">
+  <a class="sectionToggle collapsed" href="#olderNews" aria-expanded="false" aria-controls="olderNews">
     <i class="fa fa-chevron-down"></i>
-    <span class="news-more">Show earlier news (2010 &ndash; 2017)</span>
-    <span class="news-less">Hide earlier news</span>
+    <span class="toggle-more">Show earlier news (2010 &ndash; 2017)</span>
+    <span class="toggle-less">Hide earlier news</span>
   </a>
 </p>
 
@@ -120,24 +120,7 @@ The interest in medical imaging took me to join the newly established <a href="h
 </table>
 </div>
 
-<script>
-// Toggles #olderNews using Bootstrap's own .collapse/.in classes. Done in plain
-// JS rather than data-toggle="collapse" because the vendored Bootstrap 3.3.6
-// refuses to initialize against jQuery 3.x, so its collapse plugin never runs.
-(function () {
-  var toggle = document.querySelector('.newsToggle');
-  var older = document.getElementById('olderNews');
-  if (!toggle || !older) return;
-  toggle.addEventListener('click', function (e) {
-    e.preventDefault();
-    var open = older.classList.toggle('in');
-    toggle.classList.toggle('collapsed', !open);
-    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-  });
-})();
-</script>
-
-<h2 id="i-classfa-fa-chevron-righti-research-experience"><i class="fa fa-chevron-right"></i> Research Experience</h2>
+<h2 id="i-classfa-fa-chevron-righti-research-experience"><i class="fa fa-chevron-right"></i> Research and Work Experience</h2>
 <table class="table table-hover">
 <tr>
   <td class="col-md-3">2019 - 2024</td>
@@ -162,6 +145,18 @@ The interest in medical imaging took me to join the newly established <a href="h
     Machine learning and computer vision for Cardiovascular imaging.
   </td>
 </tr>
+</table>
+
+<p>
+  <a class="sectionToggle collapsed" href="#olderExperience" aria-expanded="false" aria-controls="olderExperience">
+    <i class="fa fa-chevron-down"></i>
+    <span class="toggle-more">Show earlier experience (2007 &ndash; 2018)</span>
+    <span class="toggle-less">Hide earlier experience</span>
+  </a>
+</p>
+
+<div class="collapse" id="olderExperience">
+<table class="table table-hover">
 <tr>
   <td class="col-md-3">Jan 2010 - May 2018</td>
   <td>
@@ -200,6 +195,27 @@ The interest in medical imaging took me to join the newly established <a href="h
   </td>
 </tr>
 </table>
+</div>
+
+<script>
+// Drives the "Show earlier ..." toggles (#olderNews, #olderExperience) using
+// Bootstrap's own .collapse/.in classes. Done in plain JS rather than
+// data-toggle="collapse" because the vendored Bootstrap 3.3.6 refuses to
+// initialize against jQuery 3.x, so its collapse plugin never runs.
+(function () {
+  var toggles = document.querySelectorAll('.sectionToggle');
+  Array.prototype.forEach.call(toggles, function (toggle) {
+    var target = document.querySelector(toggle.getAttribute('href'));
+    if (!target) return;
+    toggle.addEventListener('click', function (e) {
+      e.preventDefault();
+      var open = target.classList.toggle('in');
+      toggle.classList.toggle('collapsed', !open);
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+})();
+</script>
 
 <h2 id="i-classfa-fa-chevron-righti-education"><i class="fa fa-chevron-right"></i> Education</h2>
 

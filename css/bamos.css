@@ -55,23 +55,23 @@ img {
     height: 100%;
 }
 
-/* "Show earlier news" toggle: Bootstrap puts .collapsed on the trigger
-   while #olderNews is hidden, so the label and chevron swap with CSS only. */
-.newsToggle .news-less,
-.newsToggle.collapsed .news-more {
+/* "Show earlier ..." section toggles. The trigger carries .collapsed while its
+   target is hidden, so the label and chevron swap with CSS only. */
+.sectionToggle .toggle-less,
+.sectionToggle.collapsed .toggle-more {
     display: inline;
 }
 
-.newsToggle .news-more,
-.newsToggle.collapsed .news-less {
+.sectionToggle .toggle-more,
+.sectionToggle.collapsed .toggle-less {
     display: none;
 }
 
-.newsToggle .fa {
+.sectionToggle .fa {
     transition: transform 0.2s ease-in-out;
 }
 
-.newsToggle:not(.collapsed) .fa {
+.sectionToggle:not(.collapsed) .fa {
     transform: rotate(180deg);
 }
 
