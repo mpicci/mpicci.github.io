@@ -88,11 +88,6 @@
         </li>
         
       </ul>
-      <hr/>
-      <strong>
-          I am on the job market for an industry machine learning/ computer vision 
-          research position.
-      </strong>
     </div>
     
   </div>
@@ -127,7 +122,7 @@ The interest in medical imaging took me to join the newly established <a href="h
 </table>
 
 <p>
-  <a class="sectionToggle collapsed" href="#olderNews" aria-expanded="false" aria-controls="olderNews">
+  <a class="sectionToggle collapsed" data-toggle="collapse" href="#olderNews" aria-expanded="false" aria-controls="olderNews">
     <i class="fa fa-chevron-down"></i>
     <span class="toggle-more">Show earlier news (2010 &ndash; 2017)</span>
     <span class="toggle-less">Hide earlier news</span>
@@ -220,7 +215,7 @@ The interest in medical imaging took me to join the newly established <a href="h
 </table>
 
 <p>
-  <a class="sectionToggle collapsed" href="#olderExperience" aria-expanded="false" aria-controls="olderExperience">
+  <a class="sectionToggle collapsed" data-toggle="collapse" href="#olderExperience" aria-expanded="false" aria-controls="olderExperience">
     <i class="fa fa-chevron-down"></i>
     <span class="toggle-more">Show earlier experience (2007 &ndash; 2018)</span>
     <span class="toggle-less">Hide earlier experience</span>
@@ -268,26 +263,6 @@ The interest in medical imaging took me to join the newly established <a href="h
 </tr>
 </table>
 </div>
-
-<script>
-// Drives the "Show earlier ..." toggles (#olderNews, #olderExperience) using
-// Bootstrap's own .collapse/.in classes. Done in plain JS rather than
-// data-toggle="collapse" because the vendored Bootstrap 3.3.6 refuses to
-// initialize against jQuery 3.x, so its collapse plugin never runs.
-(function () {
-  var toggles = document.querySelectorAll('.sectionToggle');
-  Array.prototype.forEach.call(toggles, function (toggle) {
-    var target = document.querySelector(toggle.getAttribute('href'));
-    if (!target) return;
-    toggle.addEventListener('click', function (e) {
-      e.preventDefault();
-      var open = target.classList.toggle('in');
-      toggle.classList.toggle('collapsed', !open);
-      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-  });
-})();
-</script>
 
 <h2 id="i-classfa-fa-chevron-righti-education"><i class="fa fa-chevron-right"></i> Education</h2>
 
@@ -998,12 +973,6 @@ on 3D face matching.</p>
     </div>
   </div>
 </div>
-
-
-  <script src="/js/sp.js"></script>
-  <script src="/vendor/js/jquery.min.js"></script>
-  <script src="/vendor/js/bootstrap.min.js"></script>
-  <script src="/vendor/js/anchor.min.js"></script>
 
 
   <script src="/js/sp.js"></script>
