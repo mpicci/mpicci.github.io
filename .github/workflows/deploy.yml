@@ -23,12 +23,12 @@ jobs:
 
     steps:
       - name: Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           path: src
 
       - name: Check out master (deploy target)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: master
           path: out

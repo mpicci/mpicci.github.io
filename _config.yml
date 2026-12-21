@@ -1,5 +1,8 @@
 name: Marco Piccirilli
 url: https://mpicci.github.io
+# CI runners build in UTC; pin the zone so date filters (e.g. the footer's
+# "Last updated" stamp) match local time instead of jumping a day.
+timezone: America/Los_Angeles
 baseurl: ""
 repository: mpicci/mpicci.github.io
 
